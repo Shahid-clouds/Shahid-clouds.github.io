@@ -59,8 +59,8 @@ footer{padding:28px 0;color:var(--muted);font: .72rem 'DM Mono',monospace;text-a
 
 /* Subtle motion and interaction polish */
 :root{scroll-behavior:smooth}
-a,button,.project,.credential,.focus-card,.skill-card,.contact-box{transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease,background-color .22s ease,opacity .22s ease}
-.project:hover,.credential:hover,.focus-card:hover,.skill-card:hover{transform:translateY(-4px);box-shadow:0 14px 34px rgba(0,0,0,.20);border-color:rgba(102,170,255,.42)}
+a,button,.project,.credential,.focus-card,.skill,.contact-box{transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease,background-color .22s ease,opacity .22s ease}
+.project:hover,.credential:hover,.focus-card:hover,.skill:hover{transform:translateY(-4px);box-shadow:0 14px 34px rgba(0,0,0,.20);border-color:rgba(102,170,255,.42)}
 .btn:hover{transform:translateY(-2px)}
 nav a{transition:color .18s ease,opacity .18s ease}
 :focus-visible{outline:2px solid var(--cyan);outline-offset:3px}
@@ -252,7 +252,7 @@ links.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>links.clas
 if ('IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
   document.body.classList.add('reveal-ready');
   const revealTargets = document.querySelectorAll(
-    'section .section-label, section .section-title, section .rule, section .project-category, section .credential, section .skill-card, section .contact-box'
+    'section .section-label, section .section-title, section .rule, section .project-category, section .credential, section .skill, section .contact-box'
   );
   revealTargets.forEach(el => el.classList.add('reveal-on-scroll'));
   const revealObserver = new IntersectionObserver((entries, observer) => {
